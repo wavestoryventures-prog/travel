@@ -65,6 +65,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             url: site.url,
             telephone: site.phone,
             email: site.email,
+            sameAs: [site.instagram],
             address: {
               "@type": "PostalAddress",
               addressLocality: site.address.locality,

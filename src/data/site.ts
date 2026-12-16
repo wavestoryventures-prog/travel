@@ -14,6 +14,8 @@ export const site = {
   phone: "+917593949874",
   whatsapp: "917593949874",
   email: "wavestoryventures@gmail.com",
+  instagram: "https://www.instagram.com/wavestoryventures/",
+  instagramHandle: "@wavestoryventures",
   address: {
     locality: "Varkala",
     district: "Thiruvananthapuram",

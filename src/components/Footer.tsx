@@ -59,6 +59,11 @@ export function Footer() {
                 {site.email}
               </a>
             </li>
+            <li>
+              <a href={site.instagram} target="_blank" rel="noreferrer" className="hover:text-sun">
+                Instagram
+              </a>
+            </li>
             <li className="text-ink-mist">{site.address.full}</li>
           </FooterColumn>
         </div>

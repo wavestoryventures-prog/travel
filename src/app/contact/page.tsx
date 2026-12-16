@@ -15,6 +15,7 @@ export default function ContactPage() {
     { label: "Call", value: site.phoneDisplay, href: telUrl },
     { label: "WhatsApp", value: "Message us", href: defaultWhatsappUrl, external: true },
     { label: "Email", value: site.email, href: `mailto:${site.email}` },
+    { label: "Instagram", value: site.instagramHandle, href: site.instagram, external: true },
     {
       label: "Find us",
       value: site.address.full,
