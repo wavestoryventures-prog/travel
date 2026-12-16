@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/155whohy3jm4h.css","style"]
+:HL["/_next/static/media/4f1208595d1bf7cb-s.p.12300bye02fof.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"choosing-a-kerala-houseboat","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"guides","h":131136,"c":"$Q2"}]]
+0:{"b":"xU2o2sQC80ohVjOLIoUut","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
