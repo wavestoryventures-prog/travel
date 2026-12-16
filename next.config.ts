@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-// GitHub Pages serves plain files from /travel, so the whole site is exported as static HTML.
+// GitHub Pages serves plain files at wavestoryventures.com, so the whole site is exported as static HTML.
 const nextConfig: NextConfig = {
   output: "export",
   basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? "",

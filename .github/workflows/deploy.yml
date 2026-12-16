@@ -27,8 +27,8 @@ jobs:
 
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: /travel
-          NEXT_PUBLIC_SITE_URL: https://gokus369.github.io/travel
+          NEXT_PUBLIC_BASE_PATH: ""
+          NEXT_PUBLIC_SITE_URL: https://wavestoryventures.com
 
       - name: Publish to the gh-pages branch
         working-directory: out
